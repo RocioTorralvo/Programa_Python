@@ -1,12 +1,14 @@
 """Punto de entrada: muestra el informe de compromiso de las sesiones."""
 
-from src.datos import SESIONES
+from src.entrada import elegir_sesiones
 from src.reporte import imprimir_reporte
 
 
 def main():
-    """Carga la matriz de sesiones e imprime el informe de compromiso."""
-    imprimir_reporte(SESIONES)
+    """Pregunta el origen de los datos e imprime el informe de compromiso."""
+    sesiones = elegir_sesiones()
+    print()
+    imprimir_reporte(sesiones)
 
 
 if __name__ == "__main__":
