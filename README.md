@@ -23,6 +23,13 @@ Cada sesion es una fila con el formato:
 python main.py
 ```
 
+Al iniciar pregunta que datos usar:
+
+1. **Datos de prueba**: usa la matriz de ejemplo de `src/datos.py`.
+2. **Ingresar manualmente**: pide ID, duracion y clics de cada sesion. Se
+   exigen **al menos 5 sesiones**; despues del minimo se puede seguir
+   agregando o terminar.
+
 ## Pruebas
 
 ```
