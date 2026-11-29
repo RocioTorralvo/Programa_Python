@@ -12,7 +12,7 @@ def clasificar_compromiso(duracion, clics):
 
     Reglas:
         - "Alto":  duracion > 180 segundos y clics > 8.
-        - "Bajo":  duracion < 60 segundos o clics < 3.
+        - "Bajo":  duracion < 60 segundos y clics < 3.
         - "Medio": cualquier otro caso.
 
     Args:
@@ -32,6 +32,6 @@ def clasificar_compromiso(duracion, clics):
     """
     if duracion > DURACION_ALTA and clics > CLICS_ALTOS:
         return "Alto"
-    if duracion < DURACION_BAJA or clics < CLICS_BAJOS:
+    if duracion < DURACION_BAJA and clics < CLICS_BAJOS:
         return "Bajo"
     return "Medio"

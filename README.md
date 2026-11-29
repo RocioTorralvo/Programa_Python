@@ -14,7 +14,7 @@ Cada sesion es una fila con el formato:
 | Nivel | Condicion                               |
 |-------|-----------------------------------------|
 | Alto  | duracion > 180 segundos **y** clics > 8 |
-| Bajo  | duracion < 60 segundos **o** clics < 3  |
+| Bajo  | duracion < 60 segundos **y** clics < 3  |
 | Medio | cualquier otro caso                     |
 
 ## Como usarlo
